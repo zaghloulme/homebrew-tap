@@ -1,9 +1,8 @@
 cask "bloodtty" do
-  version "1.0.2"
-  sha256 "951f7547549e2ee2a76f1a27ea1ae872e99b8fb7f3cdf58ebed2996e7ebbc194"
+  version "1.0.3"
+  sha256 "8efd551e360c6f08f86333bdd4a0c6687b4c6f04a1377ea9af9db1c731d8e9a4"
 
-  url "https://github.com/zaghloulme/bloodtty/releases/download/v#{version}/Bloodtty-#{version}-macos-universal.dmg",
-      verified: "github.com/zaghloulme/bloodtty/"
+  url "https://github.com/zaghloulme/bloodtty/releases/download/v#{version}/Bloodtty-#{version}-macos-universal.dmg"
   name "Bloodtty"
   desc "Fast native GPU-accelerated terminal emulator"
   homepage "https://github.com/zaghloulme/bloodtty"
@@ -14,7 +13,7 @@ cask "bloodtty" do
   end
 
   auto_updates false
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Bloodtty.app"
 
