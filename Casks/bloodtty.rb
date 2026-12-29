@@ -1,11 +1,11 @@
 cask "bloodtty" do
-  version "1.0.3"
-  sha256 "8efd551e360c6f08f86333bdd4a0c6687b4c6f04a1377ea9af9db1c731d8e9a4"
+  version "1.0.4"
+  sha256 "d03d07994757c1606eb1f35b8933aea0b34c353091138f79e6dceec737fab34a"
 
   url "https://github.com/zaghloulme/bloodtty/releases/download/v#{version}/Bloodtty-#{version}-macos-universal.dmg"
   name "Bloodtty"
-  desc "Fast native GPU-accelerated terminal emulator"
-  homepage "https://github.com/zaghloulme/bloodtty"
+  desc "Native macOS terminal built in Blood"
+  homepage "https://bloodtty.org"
 
   livecheck do
     url :url
