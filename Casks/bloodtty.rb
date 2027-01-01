@@ -1,6 +1,6 @@
 cask "bloodtty" do
-  version "1.0.4"
-  sha256 "d03d07994757c1606eb1f35b8933aea0b34c353091138f79e6dceec737fab34a"
+  version "1.0.5"
+  sha256 "99b3934b5d77c1e50a7e9291fc2ff8de59ed6bc7b6757705147cc7d1c285683b"
 
   url "https://github.com/zaghloulme/bloodtty/releases/download/v#{version}/Bloodtty-#{version}-macos-universal.dmg"
   name "Bloodtty"
